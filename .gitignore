@@ -1,0 +1,6 @@
+smart_route_finder
+smart_route_finder.exe
+build/
+.vscode/
+.idea/
+*.o
